@@ -1,6 +1,6 @@
 /* CandlestickOS offline copy. Same-origin files only; nothing you type is cached. Cache-first; a new version
    of the app gets a new cache name and replaces the old one. */
-var CACHE = "cso-d6bcf94ccac8";
+var CACHE = "cso-45c4571c8e49";
 var FILES = ["./", "./index.html", "./apple-touch-icon.png", "./icon-192.png", "./icon-512.png", "./manifest.webmanifest"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
